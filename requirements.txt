@@ -1,0 +1,4 @@
+mysql-connector-python>=8.0
+python-dotenv>=1.0
+# No external dependencies required.
+# Uses Python built-in sqlite3, csv, logging and datetime modules.

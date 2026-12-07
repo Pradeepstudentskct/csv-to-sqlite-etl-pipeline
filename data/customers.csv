@@ -1,0 +1,9 @@
+customer_source_id,name,email,city
+C001,Arun Kumar,arun@example.com,Coimbatore
+C002,Priya S,priya@example.com,Chennai
+C003,Rahul M,rahul@example.com,Bengaluru
+C004,Meena R,meena@example.com,Coimbatore
+C005,Karthik P,karthik@example.com,
+C001,Arun Kumar,ARUN@example.com,Coimbatore
+C006,,missingname@example.com,Chennai
+C007,Sanjay V,invalid-email,Chennai
