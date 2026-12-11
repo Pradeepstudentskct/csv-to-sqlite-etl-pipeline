@@ -173,37 +173,3 @@ csv_to_sqlite_etl/
 |-- README.md
 |-- .gitignore
 ```
-
-## How to Run the Project
-
-### Requirements
-- Python 3.10 or newer
-- Visual Studio Code
-
-SQLite is included with Python. No separate database server or third-party Python packages are required.
-
-### Step 1: Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### Step 2: Open the project folder
-
-```bash
-cd csv-to-sqlite-etl-pipeline
-```
-
-### Step 3: Create a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-### Step 4: Activate the virtual environment (Windows PowerShell)
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-### Step 5
